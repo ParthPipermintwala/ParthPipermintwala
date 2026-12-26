@@ -176,7 +176,7 @@
 <h3 align="center">GitHub Streak</h3>
 <div align="center">
 <a href="https://github.com/parthpipermintwala">
-  <img src="./assets/streak.svg?v=51962872792-453-0-8" alt="GitHub Streak Stats" />
+  <img src="./assets/streak.svg?v=52000476916-453-0-8" alt="GitHub Streak Stats" />
 </a>
 </div>
 
